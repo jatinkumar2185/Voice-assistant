@@ -1,0 +1,22 @@
+{
+  "identity": {},
+  "preferences": {
+    "proactive_check_in": {
+      "value": "should ask how user is doing time to time automatically",
+      "updated": "2026-06-06"
+    }
+  },
+  "projects": {},
+  "relationships": {
+    "sister_name": {
+      "value": "nidhi",
+      "updated": "2026-06-11"
+    },
+    "brother_name": {
+      "value": "shinthil",
+      "updated": "2026-06-11"
+    }
+  },
+  "wishes": {},
+  "notes": {}
+}
